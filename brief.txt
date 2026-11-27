@@ -1,0 +1,39 @@
+CS 4680 Prompt Engineering
+One-Person Company: Pygame Maze Game
+Project Brief
+
+PROJECT GOAL
+
+Build a complete, playable 2D maze game using Python and Pygame. The player navigates a maze, collects pellets, and avoids four enemies. The player wins by clearing the maze and loses by running out of lives. Give the game an original title, maze layout, and character designs. Draw the game with simple shapes and colors in Pygame so it runs without external artwork or sound files.
+
+CONTROLS AND SCREENS
+
+Show the game title and basic controls on a title screen. Pressing Enter starts a new game. Use the arrow keys to move the player through open corridors. Walls block both the player and enemies. Escape and the window close button exit the game from any screen.
+
+During gameplay, display the current score, remaining lives, and number of uncollected pellets. Show the final score on both the win and loss screens. On either screen, pressing Enter starts a fresh game. Restarting restores the original maze, all pellets, starting positions, three lives, and a score of zero. Any active power effect also resets.
+
+MAZE AND ENEMIES
+
+Build one tile-based maze with clear walls and corridors. Place regular pellets and power pellets on walkable tiles. Every pellet must be reachable from the player's starting position. Put the player and enemies on separate starting tiles.
+
+Four enemies move through the corridors. At intersections, each enemy chooses a legal direction. Enemies can favor directions that bring them closer to the player when nearby. Use simple movement rules suitable for one maze.
+
+SCORING AND POWER PELLETS
+
+A regular pellet awards 10 points. A power pellet awards 50 points and activates a five-second power effect. During that time, enemies change color so the player can tell that contact with them is safe. Collecting another power pellet restarts the five-second timer.
+
+Touching an enemy while powered up awards 200 points and returns that enemy to its starting tile. Each pellet disappears when collected and awards points only once. When the power effect ends, enemies return to their normal appearance and collision behavior.
+
+LIVES AND END CONDITIONS
+
+The player starts with three lives. Contact with a normal enemy costs one life and resets the player and enemies to their starting positions. The score and collected pellets carry over after a lost life. A single collision must not deduct multiple lives.
+
+The player wins after collecting every regular pellet and power pellet. The player loses when the last life is gone. Gameplay stops when either result screen appears.
+
+DELIVERABLE
+
+Provide a runnable Python project with main.py as the entry point, a requirements.txt file that lists Pygame, and a short README.md with installation steps, the launch command, and controls. Keep the scope to one maze and local single-player gameplay.
+
+ACCEPTANCE CHECKS
+
+Verify that the game launches, the arrow keys move the player, and walls block movement. Check that pellets disappear and award the correct points, the power effect expires after five seconds, and collisions deduct lives or award points as intended. Reach both the win and loss screens. Restart from each screen and confirm that the game state resets. Check that Escape and the window close button exit the game.
