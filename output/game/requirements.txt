@@ -1,0 +1,2 @@
+# requirements.txt - Runtime dependency for Lumen Vault.
+pygame==2.6.1

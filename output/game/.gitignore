@@ -1,0 +1,3 @@
+# .gitignore - Local Python environments and bytecode are not deliverable source.
+.venv/
+__pycache__/
